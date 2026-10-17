@@ -9,7 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my academic CV (DOCX)]({{ base_path }}/files/Zinan_Liang_Academic_CV.docx)
+[Download my academic CV (PDF)]({{ base_path }}/files/Zinan_Liang_Academic_CV.pdf) · [Word version (DOCX)]({{ base_path }}/files/Zinan_Liang_Academic_CV.docx)
+
+**ORCID:** [0009-0003-0226-0412](https://orcid.org/0009-0003-0226-0412)
 
 ---
 
@@ -18,6 +20,9 @@ redirect_from:
 **National University of Singapore** — Singapore  
 *MA by Research in Linguistics* (2025 – Present)
 
+Thesis: *The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)*<br>
+Supervisor: Nala Lee
+
 **Chengyi College, Jimei University** — Xiamen, Fujian, China  
 *Bachelor of Engineering in Network Engineering* (2017 – 2021)
 
@@ -25,11 +30,52 @@ redirect_from:
 
 ## Research Interests
 
-- Language contact in southern Sinitic varieties, particularly Hakka, Yue (including Cantonese), and Min in Guangdong and Hainan
-- Typological variation in Sinitic varieties
-- Digital linguistic infrastructure for Yue varieties, including corpora and romanization
-- Corpus linguistics and lexical-resource development
-- Language technology for low-resource languages
+- Digital humanities approaches to language documentation and revitalization
+- Exploring and adapting language technologies for low-resource languages
+- Typological variation and language contact in Southern Sinitic and Southeast Asian languages
+
+---
+
+## Research Experience
+
+**Malaysian Lui Chiew (Leizhou Min)**<br>
+*MA Research and Fieldwork; National University of Singapore* (2025 – Present)
+
+- Conducted fieldwork in Tiang Dua, Melaka, and Muar, Johor, in July 2026 with 11 consultants, collecting wordlists, elicited sentences, narratives and conversation.
+- Prepared a preliminary description of phonology, word classes and syntax, recording variation among the consultants.
+- Used ELAN for time-aligned annotation and Praat for acoustic analysis of tones and rhyme duration.
+- Compared recorded patterns with Leizhou Min, Hainan Min and Malaysian Hokkien descriptions to assess regional variation and possible contact explanations.
+
+**TypeDuck — Cantonese IME with Multilingual Dictionary**  
+*Developer / Research Assistant; PI: Dr. Chaak Ming Lau, EduHK* (Sept 2022 – Dec 2024)
+
+- Developed a Cantonese IME and multilingual dictionary to support Cantonese learners from diverse ethnic backgrounds.
+- Built and deployed the IME algorithm server and implemented the dictionary interface.
+- Filtered obsolete or rare terms from the IME dictionary.
+
+**Chinese Newspaper Corpus System**  
+*Developer; PI: Prof. Sze Wing Tang, CUHK* (Oct 2020)
+
+- Developed a scraping and data-extraction system for online Chinese newspapers across Asian countries.
+
+---
+
+## Academic & Open-Source Contributions
+
+**Cantonese Computational Linguistics Infrastructure Development Workgroup (CanCLID)**  
+*Core Contributor* (2020 – Present)
+
+- Collected and curated Guangzhou Cantonese text, and trained a language model on Guangzhou and Hong Kong corpora to build a Cantonese/Mandarin classifier.
+- Led the localization of Mozilla Common Voice into Cantonese, including UI translation, corpus collection/refinement, and audio recording verification.
+- Worked on the Cantonese IME algorithm and word prediction.
+
+**Lingnaam Jyutjam (嶺南粵音)**
+*Core Contributor* (2017 – Present) — [jyutjam.org](https://jyutjam.org)
+
+- Developed [Jyutdict.org](https://jyutdict.org), a Pan-Cantonese Dictionary web application recording Yue pronunciations across Guangdong and Guangxi.
+- Participated in discussions of Yue classification and Early-Qing Cantonese phonology.
+- Collected and analysed colloquial Cantonese vocabulary and used Python to parse and filter transcripts for dictionary work.
+- Implemented tone-sandhi transcription for Jyutping++, an extended romanization scheme for Yue varieties used in dictionaries and input methods, including Bakhoi and Hamzau resources.
 
 ---
 
@@ -45,50 +91,12 @@ redirect_from:
 
 ---
 
-## Research & Employment Experience
-
-**TypeDuck — Cantonese IME with Multilingual Dictionary**  
-*Developer / Research Assistant; PI: Dr. Chaak Ming Lau, EduHK* (Sept 2022 – Dec 2024)
-
-- Developed a Cantonese Input Method Engine (IME) to assist Cantonese learners from diverse ethnic backgrounds, planned for introduction in Hong Kong primary and middle schools.
-- Built and deployed the IME algorithm server.
-- Designed and implemented the dictionary user interface.
-- Refined the Cantonese lexicon of the IME dictionary by filtering and removing obsolete or rare terminology.
-
-**Chinese Newspaper Corpus System**  
-*Developer; PI: Prof. Sze Wing Tang, CUHK* (Oct 2020)
-
-- Conceived and developed a robust scraping and data-extraction system for mainstream online Chinese newspapers across Asian countries.
-
----
-
-## Academic & Open-Source Contributions
-
-**Cantonese Computational Linguistics Infrastructure Development Workgroup (CanCLID)**  
-*Core Contributor* (2020 – Present)
-
-- Collected and curated a high-quality corpus of online text in Guangzhou Cantonese.
-- Trained a Cantonese language model based on Guangzhou and Hong Kong text corpora, subsequently building a Cantonese/Mandarin classifier.
-- Led the localization of Mozilla Common Voice into Cantonese, including UI translation, corpus collection/refinement, and audio recording verification.
-- Optimized the Cantonese IME algorithm to enhance overall functionality and prediction accuracy.
-
-**Lingnaam Jyutjam (嶺南粵音)**
-*Core Contributor* (2017 – Present) — [jyutjam.org](https://jyutjam.org)
-
-- Developed the web application for the Pan-Cantonese Dictionary ([Jyutdict.org](https://jyutdict.org)), which archives pronunciation records of Yue varieties across Guangdong and Guangxi.
-- Engaged in academic discussions concerning Yue classification and the reconstruction of Early-Qing Cantonese phonology.
-- Conducted extensive collection and analysis of colloquial Cantonese terms, contributing to the construction of proto-Yue phonetics.
-- Parsed and filtered Guangzhou Cantonese transcripts using Python for a comprehensive colloquial dictionary.
-- Introduced and implemented a Cantonese tone-sandhi transcribing solution for Jyutping++.
-
----
-
 ## Computational Methods & Data Skills
 
-- **Language modeling:** Applying computational methods to language modeling for low-resource languages, including automatic speech recognition (ASR) and text-to-speech (TTS) models.
 - **Data & NLP workflows:** Corpus collection, web scraping, data cleaning, parsing, metadata organization, and language-model-based classification for Cantonese/Mandarin data.
 - **Programming & tools:** C++, Python, pandas, regular expressions, PHP/MySQL, and Git/GitHub.
-- **Linguistics tools:** Praat for acoustic analysis and lexical data preparation for dictionaries and input methods.
+- **Linguistics tools:** ELAN for time-aligned annotation, Praat for acoustic analysis, and lexical data preparation for dictionaries and input methods.
+- **ASR workflow:** Used speech recognition to locate passages, then checked and transcribed cited forms by listening to the original recordings.
 
 ---
 
@@ -98,7 +106,7 @@ redirect_from:
 - **Fluent:** Mandarin
 - **Conversational:** Taiwan Hokkien
 - **Professional:** English
-- **Basic:** Japanese, Bahasa Melayu / Indonesian
+- **Basic:** Malay, Indonesian, Japanese
 
 ---
 

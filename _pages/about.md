@@ -9,18 +9,17 @@ redirect_from:
 
 ## About
 
-I am an **MA by Research student in Linguistics at the National University of Singapore (NUS)**. My research interests focus on **language contact and typological variation in the Sinitic varieties of far southern China**, particularly **Hakka, Yue (including Cantonese), and Min**, with a geographical focus on **Guangdong and Hainan**. I also develop digital linguistic infrastructure for Yue varieties.
+I am an **MA by Research student in Linguistics at the National University of Singapore (NUS)**. My research interests connect **digital humanities, language documentation and revitalization**, and **language technologies for low-resource languages**. I am also interested in **typological variation and language contact in Southern Sinitic and Southeast Asian languages**.
 
 My academic work is grounded in descriptive and historical linguistics, with computational methods used as research infrastructure: collecting and cleaning corpus data, organizing lexical resources, building dictionary infrastructure, and developing tools that make Yue language data easier to search, type, annotate, and share.
 
-I am currently working on **Luichiew (Leizhou Min) in Malaysia**. I welcome enquiries and conversations about this ongoing research.
+My MA thesis, *The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)*, is supervised by **Nala Lee**. It describes phonology, word classes and syntax using material collected during fieldwork in **Tiang Dua, Melaka, and Muar, Johor**, in July 2026. I welcome enquiries and conversations about this research.
 
 ### Research Interests
 
-- Language contact in southern Sinitic varieties, particularly Hakka, Yue (including Cantonese), and Min in Guangdong and Hainan
-- Typological variation in Sinitic varieties
-- Digital linguistic infrastructure for Yue varieties, including corpora and romanization
-- Corpus linguistics, lexical-resource development, and language technology for low-resource languages
+- Digital humanities approaches to language documentation and revitalization
+- Exploring and adapting language technologies for low-resource languages
+- Typological variation and language contact in Southern Sinitic and Southeast Asian languages
 
 ### Computational Methods
 
@@ -28,7 +27,8 @@ I use computational methods to support linguistic research and develop tools for
 
 - collecting, cleaning, and structuring web-based Chinese and Cantonese text data
 - building Python workflows for corpus parsing, filtering, and lexical data preparation
-- applying computational methods to language modeling for low-resource languages, including automatic speech recognition (ASR) and text-to-speech (TTS) models
+- time-aligning recordings in ELAN and using Praat for acoustic analysis
+- using speech recognition to locate passages in recordings, followed by listening and manual transcription
 - developing dictionary and input-method resources for Cantonese and Pan-Cantonese projects
 - supporting open-source language technology projects with Git-based collaborative workflows
 
