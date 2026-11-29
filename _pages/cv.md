@@ -18,7 +18,7 @@ redirect_from:
 ## Education
 
 **National University of Singapore** — Singapore  
-*MA by Research in Linguistics* (2025 – Present)
+*MA by Research in Linguistics* (2025 – 2027)
 
 Thesis: *The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)*<br>
 Supervisor: Nala Lee
@@ -43,6 +43,7 @@ Supervisor: Nala Lee
 
 - Conducted fieldwork in Tiang Dua, Melaka, and Muar, Johor, in July 2026 with 11 consultants, collecting wordlists, elicited sentences, narratives and conversation.
 - Prepared a preliminary description of phonology, word classes and syntax, recording variation among the consultants.
+- Analysed ‘give’ across double-object, permissive and passive constructions, using speaker judgements and comparison with Qiong–Lei Min and Hokkien.
 - Used ELAN for time-aligned annotation and Praat for acoustic analysis of tones and rhyme duration.
 - Compared recorded patterns with Leizhou Min, Hainan Min and Malaysian Hokkien descriptions to assess regional variation and possible contact explanations.
 

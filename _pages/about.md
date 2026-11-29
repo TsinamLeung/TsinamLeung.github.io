@@ -9,11 +9,11 @@ redirect_from:
 
 ## About
 
-I am an **MA by Research student in Linguistics at the National University of Singapore (NUS)**. My research interests connect **digital humanities, language documentation and revitalization**, and **language technologies for low-resource languages**. I am also interested in **typological variation and language contact in Southern Sinitic and Southeast Asian languages**.
+I am an **MA by Research student in Linguistics at the National University of Singapore (NUS)** (2025–2027). My research interests connect **digital humanities, language documentation and revitalization**, and **language technologies for low-resource languages**. I am also interested in **typological variation and language contact in Southern Sinitic and Southeast Asian languages**.
 
 My academic work is grounded in descriptive and historical linguistics, with computational methods used as research infrastructure: collecting and cleaning corpus data, organizing lexical resources, building dictionary infrastructure, and developing tools that make Yue language data easier to search, type, annotate, and share.
 
-My MA thesis, *The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)*, is supervised by **Nala Lee**. It describes phonology, word classes and syntax using material collected during fieldwork in **Tiang Dua, Melaka, and Muar, Johor**, in July 2026. I welcome enquiries and conversations about this research.
+My MA thesis, *The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)*, is supervised by **Nala Lee**. It describes phonology, word classes and syntax using material collected during fieldwork in **Tiang Dua, Melaka, and Muar, Johor**, in July 2026. One focus is the use of ‘give’ in double-object, permissive and passive constructions, examined through speaker judgements and comparison with Qiong–Lei Min and Hokkien. I welcome enquiries and conversations about this research.
 
 ### Research Interests
 

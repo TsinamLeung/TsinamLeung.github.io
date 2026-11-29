@@ -16,7 +16,7 @@ author_profile: true
 ### The Sketch Grammar of Malaysian Lui Chiew (Leizhou Min)
 
 **MA thesis in progress · Not yet submitted**<br>
-National University of Singapore · Supervisor: Nala Lee
+National University of Singapore · 2027 · Supervisor: Nala Lee
 
 My MA research documents Malaysian Lui Chiew (Leizhou Min), with a preliminary description of its phonology, word classes and syntax. It examines variation among speakers and considers how the recorded patterns relate to regional variation and possible language contact.
 
